@@ -11,7 +11,7 @@ documentation build src/** -f html -o docs
 ```
 npm run clean
 npm run build
-npm pulish
+npm publish
 ```
 
 3. Git tag:
